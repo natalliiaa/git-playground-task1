@@ -1,0 +1,20 @@
+notes.md
+  s_5f704596774d35::t_2f4faef24fa472 1
+  s_5f704596774d35::t_6209565f8bbfdc 2-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e49f1d40ebc40840f7e7c7090c032e9d1a8baa8a",
+  "prompts": {},
+  "sessions": {
+    "s_5f704596774d35": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59f50b8e-e689-4325-82d3-ea60ba33d9ac",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Nataliia <nataliia@slateteams.com>"
+    }
+  }
+}
